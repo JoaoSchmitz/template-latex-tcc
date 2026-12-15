@@ -1,64 +1,66 @@
 \chapter{Introdução}
 \label{cap:introducao}
 
-\section{Contexto}
+Nos últimos anos, os avanços realizados na área de Inteligência Artificial (IA) têm gerado evoluções significativas na comunicação entre humanos e sistemas computacionais. Com a criação dos modelos de linguagem de grande porte (LLMs), a interação entre os dois lados se tornou mais dinâmica e natural, especialmente devido à capacidade desses modelos de manter contexto e simular diferentes personas \cite{shanahan2023}, impulsionando o uso da IA em diversas áreas, como atendimento ao cliente, saúde e educação \cite{adamopoulou2020, almogren2024}.
 
-Nos últimos anos, os avanços realizados na área de Inteligência Artificial têm gerado evoluções significativas na comunicação entre humanos e sistemas computacionais. Com a criação dos modelos de linguagem de grande porte (LLMs), a interação entre os dois lados se tornou mais dinâmica e natural, especialmente devido à capacidade desses modelos de manter contexto e simular diferentes personas \cite{junior2025}, impulsionando o uso da IA em diversas áreas, como atendimento ao cliente, saúde e educação \cite{adamopoulou2020, almogren2024}.
+No contexto da Engenharia de Software (ES), uma das etapas mais importantes é a Engenharia de Requisitos (ER), responsável por identificar, analisar e declarar as necessidades dos \textit{stakeholders}. Entretanto, este não é um processo simples, especialmente para iniciantes, pois exige pensamento crítico, comunicação efetiva e tempo considerável para garantir que os requisitos levantados sejam compreensíveis, rastreáveis, completos e alinhados às expectativas do cliente \cite{sommerville2016}.
 
-No contexto da Engenharia de Software, uma das etapas mais importantes é a Engenharia de Requisitos, responsável por identificar, analisar e declarar as necessidades dos \textit{stakeholders}. Entretanto, este não é um processo simples, especialmente para iniciantes, pois exige pensamento crítico, comunicação efetiva e tempo considerável para garantir que os requisitos levantados sejam compreensíveis, rastreáveis, completos e alinhados às expectativas do cliente \cite{sommerville2016}.
-
-Com o intuito de facilitar este trabalho, \citeonline{junior2025} desenvolveram o ElicitBot, um agente conversacional que utiliza LLMs como base e atua como um facilitador do processo de elicitação. A ferramenta assume a persona de um analista de requisitos experiente, conduzindo entrevistas dinâmicas em contextos variados e declarando os resultados em formato padronizado (histórias de usuário). Durante seu projeto, os autores realizaram sessões práticas com estudantes da disciplina Requisitos de Software, visando validar a aplicabilidade da ferramenta que construíram. Ao analisar o \textit{feedback} recebido, percebeu-se um forte potencial pedagógico, uma vez que a interação com a ferramenta permitia aos alunos, que ainda apresentam vivência profissional limitada, compreender, na prática, o raciocínio investigativo envolvido na elicitação e formulação de requisitos.
+Com o intuito de facilitar este trabalho, \citeonline{junior2025} desenvolveram o ElicitBot, um agente conversacional que utiliza LLMs como base e atua como um facilitador do processo de elicitação. A ferramenta assume a persona de um analista de requisitos experiente, conduzindo entrevistas dinâmicas em contextos variados e declarando os resultados em formato padronizado (histórias de usuário - \textit{user stories}). Durante seu projeto, os autores realizaram sessões práticas com estudantes da disciplina Requisitos de Software, visando validar a aplicabilidade da ferramenta que construíram. Ao analisar o \textit{feedback} recebido, percebeu-se um forte potencial pedagógico, uma vez que a interação com a ferramenta permitia aos alunos, que ainda apresentam vivência profissional limitada, compreender, na prática, o raciocínio investigativo envolvido na elicitação e formulação de requisitos.
 
 Esse potencial pedagógico vai ao encontro do conceito de Educação Inteligente (\textit{Smart Education}) \cite{zhu2016}. Observa-se que, com o avanço tecnológico atual, as técnicas de ensino utilizadas por professores estão passando por um processo contínuo de transformação, migrando de modelos puramente expositivos para abordagens mais práticas e interativas \cite{lin2024, almogren2024}. A adoção dessas tecnologias no ensino não ocorre apenas pelos benefícios de seu uso, mas também pelo fato de já fazerem parte essencial da vida dos alunos. Assim, o aprendizado se torna mais dinâmico e personalizado, aumentando sua eficiência e proporcionando um ensino de maior qualidade \cite{zhu2016, almogren2024}.
 
-Diante desse cenário, surge a oportunidade de evoluir a prova de conceito proposta por \citeonline{junior2025}, por meio da implementação de melhorias na experiência de uso e da avaliação de seu impacto no aprendizado prático de estudantes matriculados em disciplinas voltadas à Engenharia de Requisitos.
+Diante desse cenário, surge a oportunidade de evoluir a prova de conceito (PoC) proposta por \citeonline{junior2025}, por meio da implementação de melhorias na experiência de uso e da avaliação de seu impacto no aprendizado prático de estudantes matriculados em disciplinas voltadas à ER.
 
 \section{Justificativa}
 
-O ensino de Engenharia de Requisitos apresenta grandes desafios, especialmente no que se refere à aplicação prática das teorias apresentadas aos alunos em sala de aula. Isso ocorre devido à natureza da área, a qual é altamente sociotécnica e exige pensamento crítico para a identificação adequada das necessidades dos \textit{stakeholders} e das particularidades de cada contexto \cite{sommerville2016}.
+O ensino de ER apresenta grandes desafios, especialmente no que se refere à aplicação prática das teorias apresentadas aos alunos em sala de aula. Isso ocorre devido à natureza da área, a qual é altamente sociotécnica e exige pensamento crítico para a identificação adequada das necessidades dos \textit{stakeholders} e das particularidades de cada contexto \cite{sommerville2016}.
 
 Nesse sentido, a presença de uma ferramenta de \textit{chatbot} inteligente baseado em LLMs, capaz de lidar com contextos variados de forma dinâmica, pode ser compreendida como um ambiente de prática simulada, no qual os alunos podem, por meio da experiência, desenvolver o raciocínio necessário para a elicitação de requisitos bem definidos \cite{urquiza2025, motger2021}. Além disso, o uso de tal ferramenta possibilita uma abordagem mais voltada às tendências atuais do mercado, pois reduz a carga associada às atividades mecânicas de declaração, permitindo que o aluno foque na análise crítica, trazendo uma maior eficiência para o processo e ajudando o desenvolvimento profissional.
 
-Por fim, esse trabalho justifica-se ao expandir o escopo da pesquisa iniciada por \citeonline{junior2025}. Apesar do avanço das tecnologias baseadas em Inteligência Artificial, ainda são limitados os estudos empíricos que exploram o uso dessas tecnologias no ensino de Engenharia de Requisitos. Portanto, ao expandir o uso educacional de uma prova de conceito previamente validada com estudantes, este trabalho contribui para a literatura de \textit{Smart Education} \cite{zhu2016, almogren2024}, fornecendo dados sobre as vantagens, limitações e desafios de uso de agentes conversacionais no apoio ao aprendizado prático de Engenharia de Requisitos.
+Por fim, esse trabalho justifica-se ao expandir o escopo da pesquisa iniciada por \citeonline{junior2025}. Apesar do avanço das tecnologias baseadas em IA, ainda são limitados os estudos empíricos que exploram o uso dessas tecnologias no ensino de ER. Portanto, ao expandir o uso educacional de uma PoC previamente validada com estudantes, este trabalho contribui para a literatura de Educação Inteligente \cite{zhu2016, almogren2024}, fornecendo dados sobre as vantagens, limitações e desafios de uso de agentes conversacionais no apoio ao aprendizado prático de ER.
 
 \section{Problema}
 
-Apesar da prova de conceito desenvolvida por \citeonline{junior2025} ter apresentado indícios de aplicabilidade pedagógica a partir de validações iniciais com estudantes, a ferramenta ainda não apresenta nível adequado de estabilidade, maturidade e escalabilidade para sua utilização controlada em turmas completas da disciplina de Requisitos de Software.
+Apesar da PoC desenvolvida por \citeonline{junior2025} ter apresentado indícios de aplicabilidade pedagógica a partir de validações iniciais com estudantes, a ferramenta ainda não apresenta nível adequado de estabilidade, maturidade e escalabilidade para sua utilização controlada em turmas completas da disciplina de Requisitos de Software.
 
-No escopo deste trabalho, essas propriedades são delimitadas por critérios técnicos específicos da Engenharia de Software:
+No escopo deste trabalho, essas propriedades são operacionalizadas a partir de atributos de qualidade e características arquiteturais consolidados na ES \cite{sommerville2016, richards2020, pressman2021}:
 
 \begin{itemize}
-    \item \textbf{Escalabilidade:} refere-se à capacidade arquitetural do sistema de suportar o acesso simultâneo de sessões autenticadas ativas sem degradação progressiva do tempo de resposta ou esgotamento dos recursos do servidor, atendendo ao dimensionamento previsto para turmas completas.
-    \item \textbf{Estabilidade:} consiste na resiliência operacional da ferramenta, caracterizada pela persistência do estado conversacional, pela eliminação de perdas abruptas de dados de sessão e pela redução de falhas de comunicação com as APIs externas de modelos de linguagem.
-    \item \textbf{Maturidade:} expressa o grau de evolução funcional e de usabilidade do artefato, garantindo que o fluxo interativo forneça mecanismos adequados de controle ao usuário, reduzindo redundâncias e comportamentos genéricos do modelo conversacional.
+    \item \textbf{Escalabilidade:} associada à eficiência de desempenho e à capacidade arquitetural do sistema de suportar o acesso simultâneo de sessões autenticadas ativas sem degradação progressiva do tempo de resposta ou esgotamento dos recursos do servidor, atendendo ao dimensionamento previsto para turmas completas \cite{richards2020}.
+    \item \textbf{Estabilidade:} relacionada aos atributos de confiabilidade, tolerância a falhas e recuperabilidade, consistindo na resiliência operacional da ferramenta, caracterizada pela persistência do estado conversacional, pela eliminação de perdas abruptas de dados de sessão e pela redução de falhas de comunicação com as APIs (\textit{Application Programming Interface}) externas de modelos de linguagem \cite{sommerville2016}.
+    \item \textbf{Maturidade:} entendida, no contexto evolutivo deste artefato, como a convergência entre adequação funcional, confiabilidade operacional e usabilidade, garantindo que o fluxo interativo forneça mecanismos adequados de controle ao usuário e reduza redundâncias e comportamentos genéricos do modelo conversacional \cite{pressman2021}.
 \end{itemize}
 
-No quesito escalabilidade, define-se usuário concorrente neste trabalho como uma sessão autenticada ativa que envia requisições simultâneas ao servidor e à API do LLM. O dimensionamento arquitetural considerou um teto de 40 a 50 usuários concorrentes, correspondente ao cenário de estresse no qual todos os estudantes de uma turma operam sessões individuais simultaneamente (simulado por meio de usuários virtuais nos testes automatizados de carga), ao passo que, na validação presencial em sala de aula, a concorrência efetiva ocorreu com uma conta compartilhada por equipe (7 sessões simultâneas por turma). Para esse patamar de projeto, consideraram-se aceitáveis uma taxa nula de falhas internas do servidor (0\% de erros de aplicação, quedas ou esgotamento do \textit{pool} de conexões) e tempos de resposta estáveis sob carga, compatíveis com a latência natural de inferência do LLM (mantendo o percentil P95 abaixo de 20 segundos frente ao limite de \textit{timeout} de 120 segundos, além de operações locais de persistência na ordem de milissegundos).
+No quesito escalabilidade, define-se usuário concorrente neste trabalho como uma sessão autenticada ativa que envia requisições simultâneas ao servidor e à API do LLM. O dimensionamento arquitetural considerou um teto de 40 a 50 usuários concorrentes, correspondente ao cenário de estresse no qual todos os estudantes de uma turma operam sessões individuais simultaneamente (simulado por meio de usuários virtuais nos testes automatizados de carga), ao passo que, na validação presencial em sala de aula, a concorrência efetiva ocorreu com uma conta compartilhada por equipe (7 sessões simultâneas por turma). Para esse patamar de projeto, consideraram-se aceitáveis uma taxa nula de falhas internas do servidor (0\% de erros de aplicação, quedas ou esgotamento do \textit{pool} de conexões) e tempos de resposta estáveis sob carga, compatíveis com a latência natural de inferência do LLM (mantendo o percentil 95 - P95 - abaixo de 20 segundos frente ao limite de \textit{timeout} de 120 segundos, além de operações locais de persistência na ordem de milissegundos).
 
-Diante desse cenário, este trabalho busca responder à seguinte questão: Como evoluir e validar uma prova de conceito de \textit{chatbot} baseado em LLMs para que ela se torne um recurso pedagógico estável, escalável e aplicável de forma controlada na disciplina de Requisitos de Software?
+Diante desse cenário, este trabalho busca responder à seguinte questão: Como evoluir e validar uma PoC de \textit{chatbot} baseado em LLMs para que ela se torne um recurso pedagógico estável, escalável e aplicável de forma controlada na disciplina de Requisitos de Software?
 
+\newpage
 \section{Objetivos}
 
-\subsection{Objetivo Geral}
+\subsection{Objetivo geral}
 
 Viabilizar a ferramenta ElicitBot permitindo seu uso controlado como recurso pedagógico de apoio à prática de elicitação de requisitos em turmas da disciplina de Requisitos de Software.
 
-\subsection{Objetivos Específicos}
+\subsection{Objetivos específicos}
+
+Para alcançar o objetivo geral, foram definidos cinco objetivos específicos (OE), apresentados a seguir:
 
 \begin{itemize}
     \item (OE1) Diagnosticar o estado atual do ElicitBot, mapeando seu escopo funcional, limitações de implementação e gargalos arquiteturais.
     \item (OE2) Estruturar o plano de evolução técnica e funcional do ElicitBot, contemplando as estratégias de mitigação arquitetural e a especificação do \textit{backlog} priorizado para uso em turma.
     \item (OE3) Implementar a evolução técnica e funcional do ElicitBot, visando torná-lo viável, estável e escalável para aplicação em cenários educacionais reais.
     \item (OE4) Validar a ferramenta em sessão prática com alunos da disciplina Requisitos de Software, coletando dados de uso e percepção dos estudantes para apoiar o seu refinamento.
-    \item (OE5) Avaliar as vantagens, limitações e desafios do uso de \textit{chatbots} baseados em LLMs no apoio ao aprendizado prático de Engenharia de Requisitos.
+    \item (OE5) Avaliar as vantagens, limitações e desafios do uso de \textit{chatbots} baseados em LLMs no apoio ao aprendizado prático de ER.
 \end{itemize}
 
 \section{Metodologia}
 
-Do ponto de vista metodológico, esta pesquisa adota a abordagem de \textit{Design Science Research} (DSR) aplicada à evolução e validação de um artefato de software educacional. A fundamentação completa, a classificação da pesquisa, os métodos para realização das atividades e, em conformidade com a Portaria CNPq nº 2.664/2026, o detalhamento das ferramentas de Inteligência Artificial Generativa utilizadas como suporte operacional nesta pesquisa são detalhados no Capítulo 3.
+Do ponto de vista metodológico, esta pesquisa adota a abordagem de \textit{Design Science Research} (DSR) aplicada à evolução e validação de um artefato de software educacional. A fundamentação completa, a classificação da pesquisa, os métodos para realização das atividades e, em conformidade com a Portaria CNPq (Conselho Nacional de Desenvolvimento Científico e Tecnológico) nº 2.664/2026, o detalhamento das ferramentas de Inteligência Artificial Generativa (IAG) utilizadas como suporte operacional nesta pesquisa são detalhados no Capítulo 3.
 
-A Tabela \ref{tab:objetivos_atividades} sumariza a relação entre os objetivos específicos (OE) e as atividades metodológicas estipuladas, delimitando claramente o escopo de entrega de cada fase do projeto.
+A Tabela \ref{tab:objetivos_atividades} sumariza a relação entre os OE e as atividades metodológicas estipuladas, delimitando claramente o escopo de entrega de cada fase do projeto.
 
+\newpage
 \noindent
 {
 \footnotesize 
@@ -68,14 +70,14 @@ A Tabela \ref{tab:objetivos_atividades} sumariza a relação entre os objetivos 
     \caption{Objetivos específicos e atividades detalhadas por fase do projeto}
     \label{tab:objetivos_atividades} \\
     \toprule
-    \textbf{Objetivos Específicos (OE)} & \textbf{Atividades} \\
+    \textbf{OE} & \textbf{Atividades} \\
     \midrule
     \endfirsthead
 
     \multicolumn{2}{c}%
     {{\bfseries \tablename\ \thetable{} -- continuação da página anterior}} \\
     \toprule
-    \textbf{Objetivos Específicos (OE)} & \textbf{Atividades} \\
+    \textbf{OE} & \textbf{Atividades} \\
     \midrule
     \endhead
 
@@ -83,7 +85,7 @@ A Tabela \ref{tab:objetivos_atividades} sumariza a relação entre os objetivos 
     \endfoot
 
     \bottomrule
-    \multicolumn{2}{c}{\small Fonte: Elaborada pelo autor.} \\
+    \multicolumn{2}{c}{\small Fonte: Elaborada pelo autor} \\
     \endlastfoot
     
     (OE1) Diagnosticar o estado atual do ElicitBot, mapeando seu escopo funcional, limitações de implementação e gargalos arquiteturais. & 
@@ -109,15 +111,15 @@ A Tabela \ref{tab:objetivos_atividades} sumariza a relação entre os objetivos 
     A4.4: Aplicação das correções imediatas para refinamento do sistema. \\
     \midrule
     
-    (OE5) Avaliar as vantagens, limitações e desafios do uso de \textit{chatbots} baseados em LLMs no apoio ao aprendizado prático de Engenharia de Requisitos. & 
+    (OE5) Avaliar as vantagens, limitações e desafios do uso de \textit{chatbots} baseados em LLMs no apoio ao aprendizado prático de ER. & 
     A5.1: Consolidação, higienização e apuração estatística dos dados quantitativos. \newline
     A5.2: Triangulação dos resultados quantitativos e qualitativos da validação. \newline
     A5.3: Análise comparativa da evolução técnica e funcional da ferramenta. \\
 \end{xltabular}
 }
 
-\section{Resultados Alcançados e Organização do Trabalho}
+\section{Resultados alcançados e organização do trabalho}
 
-Como síntese dos resultados alcançados por esta pesquisa, a reengenharia do ElicitBot consolidou uma plataforma web desacoplada, persistente e orientada por uma Máquina de Estados Finita de 12 etapas, capaz de guiar o estudante desde a compreensão do domínio e do problema até a especificação e validação rastreável de Requisitos Funcionais. Nos testes automatizados de carga e resistência, a nova arquitetura suportou até 50 usuários virtuais simultâneos contínuos com 0\% de falhas. Em sua validação prática presencial, conduzida em duas sessões de horários distintos da disciplina de Requisitos de Software da Universidade de Brasília (UnB), participaram 78 estudantes no total, organizados em 14 equipes (7 equipes operando simultaneamente em cada sessão, com uma conta compartilhada por equipe). Ao longo das duas turmas, o sistema processou 519 turnos conversacionais, operando com latência mediana de 5,14 segundos, taxa de reaproveitamento de \textit{cache} em 74,0\% das requisições e custo total em nuvem de R\$ 20,84. Na avaliação de percepção reportada pelos $N = 65$ respondentes no questionário ($\alpha = 0,877$), todos os 20 critérios investigados obtiveram mediana e moda máximas ($5,0$), com média global de $\mu = 4,49$, destacando-se os índices de aprovação positiva quanto à percepção de adesão ao fluxo lógico (100,0\%), rastreabilidade de requisitos (96,6\%), satisfação com a interação (90,8\%) e potencial de adoção em projetos futuros (83,1\%).
+Como síntese dos resultados alcançados por esta pesquisa, a reengenharia do ElicitBot consolidou uma plataforma web desacoplada, persistente e orientada por uma máquina de estados finita (FSM) de 12 etapas, capaz de guiar o estudante desde a compreensão do domínio e do problema até a especificação e validação rastreável de Requisitos Funcionais. Nos testes automatizados de carga e resistência, a nova arquitetura suportou até 50 usuários virtuais simultâneos contínuos com 0\% de falhas internas de servidor ou de infraestrutura. Em sua validação prática presencial, conduzida em duas sessões de horários distintos da disciplina de Requisitos de Software da Universidade de Brasília (UnB), participaram 78 estudantes no total, organizados em 14 equipes (7 equipes operando simultaneamente em cada sessão, com uma conta compartilhada por equipe). Ao longo das duas turmas, o sistema processou 519 turnos conversacionais, operando com latência mediana de 5,14 segundos, taxa de reaproveitamento de \textit{cache} em 74,0\% das requisições e custo total em nuvem de R\$ 20,84. Na avaliação de percepção reportada pelos $N = 65$ respondentes no questionário ($\alpha = 0,877$), todos os 20 critérios investigados obtiveram mediana e moda máximas ($5,0$), com média global de $\mu = 4,49$, destacando-se os índices de aprovação positiva quanto à percepção de adesão ao fluxo lógico (100,0\%), rastreabilidade de requisitos (96,6\%), satisfação com a interação (90,8\%) e potencial de adoção em projetos futuros (83,1\%).
 
-O restante desta monografia está estruturado em cinco capítulos adicionais. O Capítulo \ref{cap:fundamentacao} (Fundamentação Teórica) apresenta os conceitos essenciais de Engenharia de Requisitos, os desafios de seu ensino prático, o paradigma da Educação Inteligente (\textit{Smart Education}), a caracterização da prova de conceito precursora do ElicitBot e o posicionamento do estudo frente aos trabalhos correlatos. O Capítulo \ref{cap:metodologia} (Metodologia) detalha o delineamento da pesquisa sob o paradigma da \textit{Design Science Research} (DSR), as práticas de Engenharia de Software adotadas, a declaração de uso ético de ferramentas de Inteligência Artificial Generativa e os procedimentos metodológicos estipulados para as quatro fases do projeto. O Capítulo \ref{cap:resultados} (Execução da Pesquisa e Resultados) documenta a execução prática das Fases 1, 2 e 3, abrangendo o diagnóstico do sistema herdado, a especificação dos Registros de Decisão Arquitetural (ADRs) e \textit{Backlogs}, a implementação da nova arquitetura, os testes de estabilidade sob carga, a aplicação em sala de aula, o plano de ação qualitativo com as correções imediatas implementadas e a exposição direta das estatísticas descritivas (A5.1). Na sequência, o Capítulo \ref{cap:analise} (Análise dos Resultados) aprofunda a interpretação crítica desses indicadores por meio da triangulação metodológica entre percepção discente, relatos abertos e telemetria operacional (A5.2), realiza a análise comparativa multicritério entre a prova de conceito e a versão evoluída (A5.3) e discute as contribuições e as limitações do estudo. Por fim, o Capítulo \ref{cap:consideracoes_finais} (Considerações Finais) sintetiza o cumprimento dos objetivos propostos, responde à questão de pesquisa e elenca as direções para trabalhos futuros.
+O restante desta monografia está estruturado em cinco capítulos adicionais. O Capítulo \ref{cap:fundamentacao} (Fundamentação Teórica) apresenta os conceitos essenciais de ER, os desafios de seu ensino prático, o paradigma da Educação Inteligente, a caracterização da PoC precursora do ElicitBot e o posicionamento do estudo frente aos trabalhos correlatos. O Capítulo \ref{cap:metodologia} (Metodologia) detalha o delineamento da pesquisa sob o paradigma da DSR, as práticas de ES adotadas, a declaração de uso ético de ferramentas de IAG e os procedimentos metodológicos estipulados para as quatro fases do projeto. O Capítulo \ref{cap:resultados} (Execução da Pesquisa e Resultados) documenta a execução prática das Fases 1, 2 e 3, abrangendo o diagnóstico do sistema herdado, a especificação dos Registros de Decisão Arquitetural (ADRs) e \textit{backlogs}, a implementação da nova arquitetura, os testes de estabilidade sob carga, a aplicação em sala de aula, o plano de ação qualitativo com as correções imediatas implementadas e a exposição direta das estatísticas descritivas (A5.1). Na sequência, o Capítulo \ref{cap:analise} (Análise dos Resultados) aprofunda a interpretação crítica desses indicadores por meio da triangulação metodológica entre percepção discente, relatos abertos e telemetria operacional (A5.2), realiza a análise comparativa multicritério entre a PoC e a versão evoluída (A5.3) e discute as contribuições e as limitações do estudo. Por fim, o Capítulo \ref{cap:consideracoes_finais} (Considerações Finais) sintetiza o cumprimento dos objetivos propostos, responde à questão de pesquisa e elenca as direções para trabalhos futuros.
